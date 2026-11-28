@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>我们的一年 · 一周年纪念</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#openingScene" aria-label="回到开始">
+      <span>ONE</span>
+      <span class="wordmark-heart">♡</span>
+      <span>365</span>
+    </a>
+
+    <nav class="chapter-dots" aria-label="纪念页面章节">
+      <button class="chapter-dot is-current" type="button" data-go-scene="openingScene" aria-label="第一幕：小猫开门"></button>
+      <button class="chapter-dot" type="button" data-go-scene="cakeScene" aria-label="第二幕：许愿蛋糕"></button>
+      <button class="chapter-dot" type="button" data-go-scene="polaroidScene" aria-label="第三幕：拍立得"></button>
+      <button class="chapter-dot" type="button" data-go-scene="memoryScene" aria-label="第四幕：我们的照片"></button>
+      <button class="chapter-dot" type="button" data-go-scene="treeScene" aria-label="第五幕：心愿树"></button>
+      <button class="chapter-dot" type="button" data-go-scene="finaleScene" aria-label="第六幕：一起看烟花"></button>
+    </nav>
+
+  </header>
+
+  <main id="storybook">
+    <section class="scene scene-opening is-active" id="openingScene" aria-labelledby="openingTitle" data-scene-index="0">
+      <div class="opening-copy reveal-on-load">
+        <h1 id="openingTitle">我们一年</h1>
+      </div>
+
+      <div class="opening-stage" id="openingStage" data-step="closed">
+        <div class="stage-glow glow-one" aria-hidden="true"></div>
+        <div class="stage-glow glow-two" aria-hidden="true"></div>
+        <div class="confetti-field" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="door-scene" aria-hidden="true">
+          <div class="door-arch"></div>
+          <div class="door-reveal">
+            <span class="door-spark spark-a">✦</span>
+            <span class="door-spark spark-b">✦</span>
+            <span class="door-spark spark-c">✧</span>
+          </div>
+          <div class="door">
+            <div class="door-panel">
+              <div class="door-window"></div>
+              <div class="door-handle"></div>
+            </div>
+          </div>
+        </div>
+
+        <button class="cat-button" id="catButton" type="button" aria-describedby="catHint">
+          <span class="cat-shadow" aria-hidden="true"></span>
+          <span class="sr-only" id="catHint">点一下小猫，打开礼物门</span>
+          <svg class="cat" viewBox="0 0 260 280" role="img" aria-label="一只招手的小猫">
+            <g class="cat-tail">
+              <path d="M195 214c53-12 57-54 30-64-17-7-28 8-18 21" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+            </g>
+            <g class="cat-body">
+              <path d="M61 239c2-72 31-124 70-124 48 0 76 50 78 124Z" fill="currentColor"/>
+              <path d="M77 244c1-53 20-91 55-91 35 0 57 40 60 91Z" fill="#fffaf7" opacity=".84"/>
+              <ellipse cx="130" cy="137" rx="67" ry="57" fill="currentColor"/>
+              <path d="M74 102 63 38l51 34M184 103l14-65-53 35" fill="currentColor"/>
+              <path d="m78 86-5-30 25 18M181 87l8-31-27 18" fill="#ba846e"/>
+              <ellipse cx="105" cy="133" rx="7" ry="10" fill="#3f3a37"/>
+              <ellipse cx="157" cy="133" rx="7" ry="10" fill="#3f3a37"/>
+              <circle cx="107" cy="130" r="2.3" fill="#fff"/>
+              <circle cx="159" cy="130" r="2.3" fill="#fff"/>
+              <path d="M124 153c4 4 9 4 13 0" fill="none" stroke="#3f3a37" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="m130 149-5-4h11Z" fill="#b86f65"/>
+              <g class="cat-paw cat-paw-left">
+                <ellipse cx="84" cy="193" rx="24" ry="34" transform="rotate(-22 84 193)" fill="currentColor"/>
+                <path d="M73 181c-2-5 4-8 8-3M88 178c-2-5 4-8 8-3M102 182c-2-5 4-8 8-3" fill="none" stroke="#9b6e60" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <g class="cat-paw cat-paw-right">
+                <ellipse cx="176" cy="195" rx="24" ry="34" transform="rotate(22 176 195)" fill="currentColor"/>
+                <path d="M165 182c-2-5 4-8 8-3M180 178c-2-5 4-8 8-3M194 182c-2-5 4-8 8-3" fill="none" stroke="#9b6e60" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <path d="m88 160-27 1M92 169l-27 8M172 160l27 1M168 169l27 8" fill="none" stroke="#82695d" stroke-width="2.4" stroke-linecap="round" opacity=".75"/>
+              <path d="M97 228c10-7 20-7 31 0s21 7 31 0" fill="none" stroke="#c59c85" stroke-width="3" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </button>
+
+      </div>
+
+    </section>
+
+    <section class="scene scene-cake" id="cakeScene" aria-labelledby="cakeTitle" data-scene-index="1" aria-hidden="true">
+      <h2 class="sr-only" id="cakeTitle">许愿蛋糕</h2>
+      <p class="cake-wish-copy" id="cakeWishCopy">
+        按住许愿，等小猫爬上去帮你吹灭蜡烛
+      </p>
+
+      <div class="cake-stage" id="cakeStage" data-step="ready">
+        <div class="night-window" aria-hidden="true">
+          <span class="night-moon"></span>
+          <span class="night-star ns-a">✦</span>
+          <span class="night-star ns-b">✧</span>
+          <span class="night-star ns-c">·</span>
+          <span class="night-star ns-d">✦</span>
+          <span class="night-star ns-e">·</span>
+        </div>
+
+        <div class="cake-scene" id="cakeVisual" aria-hidden="true">
+          <img class="cake-reference" src="assets/cake-elegant.svg" alt="一周年奶油蛋糕">
+          <span class="reference-flame" aria-hidden="true"></span>
+          <div class="smoke-scene" id="smokeScene" aria-hidden="true">
+            <span class="smoke-puff puff-a"></span>
+            <span class="smoke-puff puff-b"></span>
+            <span class="smoke-puff puff-c"></span>
+          </div>
+        </div>
+
+        <div class="blow-cat" aria-hidden="true">
+          <svg viewBox="0 0 220 220">
+            <path d="M172 176c42-8 33-54 8-47" fill="none" stroke="#c9b296" stroke-width="17" stroke-linecap="round"/>
+            <path d="M55 205c7-34 21-59 51-59 33 0 49 26 56 59Z" fill="#c9b296"/>
+            <ellipse cx="110" cy="119" rx="52" ry="44" fill="#c9b296"/>
+            <path d="m65 92-7-44 39 25M157 92l8-44-42 25" fill="#c9b296"/>
+            <path d="m69 78-4-23 20 14M155 78l5-23-22 14" fill="#b77b67"/>
+            <ellipse cx="92" cy="119" rx="5" ry="8" fill="#383634"/>
+            <ellipse cx="128" cy="119" rx="5" ry="8" fill="#383634"/>
+            <circle cx="94" cy="116" r="1.8" fill="#fff"/>
+            <circle cx="130" cy="116" r="1.8" fill="#fff"/>
+            <path d="m106 136-4-3h9Z" fill="#b86f65"/>
+            <path d="M102 137c5 5 11 5 16 0" fill="none" stroke="#4f423d" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M70 130H48M73 138l-21 5M150 130h22M147 138l21 5" fill="none" stroke="#82695d" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="72" cy="177" rx="18" ry="26" transform="rotate(-20 72 177)" fill="#c9b296"/>
+            <ellipse cx="149" cy="178" rx="18" ry="26" transform="rotate(20 149 178)" fill="#c9b296"/>
+          </svg>
+        </div>
+
+        <button class="wish-button" id="wishButton" type="button">
+          <span class="wish-ring" aria-hidden="true"></span>
+          <span class="wish-label">按住许愿</span>
+          <small>长按，再慢慢松开</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="scene scene-polaroid" id="polaroidScene" aria-labelledby="polaroidTitle" data-scene-index="2" aria-hidden="true">
+      <h2 class="sr-only" id="polaroidTitle">我们的第一张拍立得</h2>
+      <div class="polaroid-stage" id="polaroidStage" data-step="ready">
+        <div class="camera-body" aria-hidden="true">
+          <span class="camera-lens"><i></i></span>
+          <span class="camera-flash"></span>
+          <span class="camera-slot"></span>
+          <span class="camera-brand">POLAROID</span>
+          <span class="camera-rainbow"></span>
+        </div>
+
+        <article class="polaroid-photo" id="polaroidPhoto">
+          <div class="polaroid-image">
+            <img src="assets/candle.png" alt="我第一次送给你的吹蜡烛合照">
+            <span class="developing-layer" aria-hidden="true"></span>
+          </div>
+          <div class="polaroid-footer">
+            <span>OUR FIRST WISH</span>
+            <span class="polaroid-number">01 / 365</span>
+          </div>
+        </article>
+
+        <div class="polaroid-copy" id="polaroidCopy" aria-hidden="true">
+          <span>OUR FIRST WISH</span>
+          <p>从这一根小小的蜡烛开始，<br>我们把「我」写成了「我们」。</p>
+        </div>
+
+        <button class="camera-button" id="cameraButton" type="button" aria-label="拍照">
+          <span class="camera-button-icon" aria-hidden="true"></span>
+          按下快门
+        </button>
+        <button class="primary-button polaroid-next" id="polaroidNext" type="button" hidden>
+          去拆我们的照片盲盒 <span>→</span>
+        </button>
+        <div class="camera-flare" id="cameraFlare" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="scene scene-memories" id="memoryScene" aria-labelledby="memoryTitle" data-scene-index="3" aria-hidden="true">
+      <div class="memory-heading">
+        <p class="eyebrow">365 DAYS, ONE LITTLE UNIVERSE</p>
+        <h2 id="memoryTitle">我们的一年</h2>
+        <p>照片都藏在盲盒里，先看爱心。<br>散成一场星星雨后，它们会乖乖排回原位。</p>
+      </div>
+
+      <div class="heart-universe" id="heartUniverse">
+        <div class="heart-grid" id="heartGrid" aria-label="由照片方块组成的爱心"></div>
+        <span class="orbit-star orbit-a" aria-hidden="true">✦</span>
+        <span class="orbit-star orbit-b" aria-hidden="true">✧</span>
+        <span class="orbit-star orbit-c" aria-hidden="true">✦</span>
+        <span class="orbit-star orbit-d" aria-hidden="true">·</span>
+      </div>
+
+      <p class="memory-tip" id="memoryTip">方块停了以后，点一下就能拆开</p>
+
+      <div class="memory-actions">
+        <button class="secondary-button" id="shuffleHeart" type="button"><span>✦</span> 再看一次星星雨</button>
+        <button class="secondary-button" id="randomMemory" type="button"><span>?</span> 随机拆一颗</button>
+      </div>
+
+      <button class="primary-button chapter-button" id="toTree" type="button">
+        开启我们的下一个篇章 <span>→</span>
+      </button>
+    </section>
+
+    <section class="scene scene-tree" id="treeScene" aria-labelledby="treeTitle" data-scene-index="4" aria-hidden="true">
+      <div class="tree-copy">
+        <p class="eyebrow">A PLACE FOR EVERY KIND WORD</p>
+        <h2 id="treeTitle">把想说的话，挂在树上。</h2>
+        <p>树上的爱心是我留给你的信。<br><strong>也请你留下一句话给我吧，挂多少颗都可以。</strong></p>
+      </div>
+
+      <div class="tree-stage" id="treeStage">
+        <div class="tree-haze" aria-hidden="true"></div>
+        <svg class="tree" viewBox="0 0 1000 760" role="img" aria-label="一棵开着粉色花的大树">
+          <filter id="softGlow">
+            <feGaussianBlur stdDeviation="7" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <g class="tree-shadow">
+            <ellipse cx="505" cy="710" rx="280" ry="35"/>
+          </g>
+          <g class="tree-trunk">
+            <path d="M468 707c6-125 17-241 11-344-4-65 18-110 47-155 15-23 19-46 10-70-6-18 15-23 25-8 12 19 8 44-4 66-17 31-23 63-11 94 20 51 38 94 25 131-13 37-4 72 29 105 40 41 55 97 41 181Z"/>
+            <path d="M505 363C421 294 350 260 268 240c37 5 65-7 94-24 42-24 87 4 141 69Z"/>
+            <path d="M514 317c64-81 122-123 205-147-25 27-33 53-33 77 0 32-45 49-96 83Z"/>
+            <path d="M526 440c-77-35-138-38-206-16 28 2 48 15 66 31 30 27 71 30 137 16Z"/>
+            <path d="M525 518c84-47 150-53 220-31-27 7-46 21-62 42-24 30-70 31-145 21Z"/>
+          </g>
+          <g class="tree-leaves" filter="url(#softGlow)">
+            <g class="leaf-cloud cloud-one">
+              <circle cx="332" cy="187" r="93"/>
+              <circle cx="430" cy="144" r="107"/>
+              <circle cx="543" cy="174" r="119"/>
+              <circle cx="643" cy="146" r="101"/>
+              <circle cx="725" cy="199" r="83"/>
+            </g>
+            <g class="leaf-cloud cloud-two">
+              <circle cx="280" cy="285" r="88"/>
+              <circle cx="400" cy="253" r="106"/>
+              <circle cx="531" cy="281" r="108"/>
+              <circle cx="660" cy="263" r="105"/>
+              <circle cx="761" cy="306" r="78"/>
+            </g>
+            <g class="leaf-cloud cloud-three">
+              <circle cx="250" cy="378" r="67"/>
+              <circle cx="362" cy="361" r="76"/>
+              <circle cx="697" cy="377" r="72"/>
+              <circle cx="786" cy="405" r="57"/>
+            </g>
+          </g>
+          <g class="tree-blossoms" aria-hidden="true">
+            <circle cx="301" cy="173" r="7"/>
+            <circle cx="366" cy="136" r="5"/>
+            <circle cx="442" cy="101" r="6"/>
+            <circle cx="511" cy="129" r="5"/>
+            <circle cx="585" cy="92" r="7"/>
+            <circle cx="653" cy="132" r="5"/>
+            <circle cx="720" cy="175" r="6"/>
+            <circle cx="307" cy="261" r="5"/>
+            <circle cx="396" cy="225" r="6"/>
+            <circle cx="486" cy="212" r="5"/>
+            <circle cx="578" cy="222" r="6"/>
+            <circle cx="684" cy="241" r="5"/>
+            <circle cx="748" cy="288" r="6"/>
+            <circle cx="332" cy="346" r="5"/>
+            <circle cx="428" cy="323" r="6"/>
+            <circle cx="629" cy="338" r="5"/>
+            <circle cx="714" cy="365" r="6"/>
+          </g>
+        </svg>
+
+        <button class="tree-letter" id="treeLetter" type="button" aria-label="点开挂在树上的信">
+          <span class="tree-letter-envelope" aria-hidden="true">
+            <i></i>
+          </span>
+          <span class="tree-letter-label">点开我的信</span>
+        </button>
+
+        <div class="heart-notes-layer" id="heartNotesLayer" aria-live="polite"></div>
+        <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+      </div>
+
+      <div class="tree-actions">
+        <button class="secondary-button" id="addHeartButton" type="button">
+          <span>♡</span> 给这棵树添一颗你的心
+        </button>
+        <button class="secondary-button" id="shakeTreeButton" type="button">
+          <span>❀</span> 摇一摇树枝
+        </button>
+        <span class="heart-count" id="heartCount">树上已经有 1 颗心了</span>
+      </div>
+
+      <button class="primary-button chapter-button" id="toFinale" type="button">
+        一起去看烟花 <span>→</span>
+      </button>
+    </section>
+
+    <section class="scene scene-finale" id="finaleScene" aria-labelledby="finaleTitle" data-scene-index="5" aria-hidden="true">
+      <h2 class="sr-only" id="finaleTitle">一起看烟花</h2>
+      <div class="finale-sky" id="finaleSky" role="button" tabindex="0" aria-label="点击夜空额外放一场烟花">
+        <img class="finale-reference" src="assets/final-fireworks-reference.jpg" alt="两个人一起看烟花">
+        <div class="firework-layer" id="fireworkLayer" aria-hidden="true"></div>
+        <svg class="finale-art" viewBox="0 0 900 620" role="img" aria-label="一对男女并肩站在画面中央看烟花">
+          <defs>
+            <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#101b27"/>
+              <stop offset=".52" stop-color="#243746"/>
+              <stop offset="1" stop-color="#806d60"/>
+            </linearGradient>
+            <linearGradient id="figureLight" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#263743"/>
+              <stop offset=".55" stop-color="#14222b"/>
+              <stop offset="1" stop-color="#35444e"/>
+            </linearGradient>
+            <filter id="softFigureGlow">
+              <feGaussianBlur stdDeviation="5" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <rect class="finale-sky-fill" x="0" y="0" width="900" height="620" rx="54"/>
+          <circle class="finale-moon" cx="145" cy="119" r="42"/>
+          <g class="distant-stars" aria-hidden="true">
+            <circle cx="232" cy="86" r="2.3"/><circle cx="316" cy="130" r="1.7"/>
+            <circle cx="426" cy="73" r="2"/><circle cx="532" cy="111" r="1.6"/>
+            <circle cx="688" cy="91" r="2.3"/><circle cx="781" cy="143" r="1.7"/>
+            <circle cx="108" cy="229" r="1.8"/><circle cx="752" cy="243" r="2"/>
+          </g>
+          <g class="city-line" aria-hidden="true">
+            <path d="M0 472h84v-37h34v70h68v-92h42v44h71v-63h40v65h85v-103h36v125h75v-76h34v51h68v-117h49v93h83v-63h33v48h98v-89h48v50h52v101H0Z"/>
+          </g>
+          <g class="couple-figures" filter="url(#softFigureGlow)">
+            <g class="girl">
+              <ellipse cx="386" cy="226" rx="27" ry="34" fill="url(#figureLight)"/>
+              <path d="M351 226c-1-38 8-61 35-62 28 1 39 24 37 62-9-16-20-26-37-26-16 0-27 10-35 26Z" fill="#14232d"/>
+              <path d="M373 253h27l6 24h-39Z" fill="#14232d"/>
+              <path d="M347 274c11-18 67-19 79 0l12 104c-4 25-19 41-43 41-25 0-41-16-46-41Z" fill="url(#figureLight)"/>
+              <path d="M350 282c-19 31-24 66-19 101l17 4c-3-36 4-68 18-93Z" fill="#14232d"/>
+              <path d="M423 282c12 28 15 59 12 91l-17 2c1-31-4-59-14-84Z" fill="#14232d"/>
+              <path d="M354 400c-2 47-1 101 3 148h25c1-55 6-104 16-148Z" fill="#14232d"/>
+              <path d="M382 400c10 44 18 93 21 148h26c-6-56-15-109-27-148Z" fill="#14232d"/>
+              <path d="M349 540c12-6 29-5 37 2l-2 17h-38c-9-2-8-13 3-19Z" fill="#101b24"/>
+              <path d="M399 542c12-8 28-7 37-1 10 7 9 16-2 18h-38Z" fill="#101b24"/>
+            </g>
+            <g class="boy">
+              <ellipse cx="482" cy="203" rx="29" ry="34" fill="url(#figureLight)"/>
+              <path d="M453 196c-2-34 12-54 31-55 22 1 35 21 31 55-7-14-18-23-31-23-14 0-24 9-31 23Z" fill="#14232d"/>
+              <path d="M469 232h27l7 24h-41Z" fill="#14232d"/>
+              <path d="M441 255c15-19 75-19 88 1l13 121c-5 27-22 43-58 43-36 0-54-16-59-43Z" fill="url(#figureLight)"/>
+              <path d="M445 265c-24 28-31 63-28 101l18 2c-2-34 8-64 27-88Z" fill="#14232d"/>
+              <path d="M526 265c22 28 29 63 25 99l-18 2c2-33-7-62-24-86Z" fill="#14232d"/>
+              <path d="M446 402c-4 46-2 99 3 146h29c1-54 4-103 12-146Z" fill="#14232d"/>
+              <path d="M487 402c9 43 15 92 18 146h31c-7-54-18-107-33-146Z" fill="#14232d"/>
+              <path d="M443 539c13-6 30-5 38 2l-2 18h-40c-9-2-7-14 4-20Z" fill="#101b24"/>
+              <path d="M503 542c12-8 29-7 39 0 10 7 8 16-3 17h-40Z" fill="#101b24"/>
+            </g>
+            <path class="joined-hands" d="M420 362c9-9 17-11 26-7" fill="none" stroke="#14232d" stroke-width="11" stroke-linecap="round"/>
+          </g>
+          <ellipse class="ground-shadow" cx="450" cy="575" rx="206" ry="27"/>
+          <path class="horizon" d="M54 547c163-21 341-28 792 0v73H54Z"/>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="memory-dialog" id="memoryDialog" aria-labelledby="memoryDialogTitle">
+    <button class="dialog-close" type="button" data-close-dialog="memoryDialog" aria-label="关闭照片">×</button>
+    <div class="memory-dialog-media">
+      <img id="memoryImage" alt="" hidden>
+      <div class="memory-art-large" id="memoryArtLarge" aria-hidden="true">
+        <span id="memoryArtIcon">✦</span>
+      </div>
+    </div>
+    <div class="memory-dialog-copy">
+      <p class="eyebrow">A LITTLE MEMORY</p>
+      <h3 id="memoryDialogTitle">我们的第一根蜡烛</h3>
+      <p class="story-date" id="memoryDialogDate">DAY 365 · OUR FIRST WISH</p>
+      <label for="memoryStory">这张照片背后的故事</label>
+      <textarea id="memoryStory" rows="6" placeholder="把这张照片发生的事写在这里……"></textarea>
+      <div class="dialog-actions">
+        <span class="save-state" id="memorySaveState">会自动保存</span>
+        <button class="mini-button" id="saveMemoryStory" type="button">收好这段故事</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="letter-dialog" id="letterDialog" aria-labelledby="letterDialogTitle">
+    <button class="dialog-close" type="button" data-close-dialog="letterDialog" aria-label="合上信">×</button>
+    <div class="envelope-back" aria-hidden="true"></div>
+    <article class="letter-paper">
+      <p class="letter-date">TO MY FAVORITE PERSON</p>
+      <h2 id="letterDialogTitle">写给我们的一周年</h2>
+      <div class="letter-rule"></div>
+      <label class="sr-only" for="letterText">写给男朋友的信</label>
+      <textarea id="letterText" rows="9" spellcheck="false" placeholder="亲爱的你：&#10;&#10;这封信的内容还没写完。等我们把想说的话准备好，再一起放进来。"></textarea>
+      <p class="letter-signature">一直陪着你的小芮 ♡</p>
+      <span class="letter-seal" aria-hidden="true">US♡</span>
+    </article>
+  </dialog>
+
+  <dialog class="note-dialog" id="addHeartDialog" aria-labelledby="addHeartTitle">
+    <button class="dialog-close" type="button" data-close-dialog="addHeartDialog" aria-label="关闭">×</button>
+    <p class="eyebrow">A NOTE FROM YOUR HEART</p>
+    <h2 id="addHeartTitle">留一句想对我说的话</h2>
+    <p>它会变成一颗爱心，一直挂在这棵树上。</p>
+    <label class="sr-only" for="newHeartText">想说的话</label>
+    <textarea id="newHeartText" rows="5" maxlength="180" placeholder="比如：下一次也还要和你一起吹蜡烛。"></textarea>
+    <div class="dialog-actions">
+      <span class="character-count"><span id="heartCharCount">0</span>/180</span>
+      <button class="mini-button" id="saveHeartButton" type="button">挂上去</button>
+    </div>
+  </dialog>
+
+  <dialog class="note-dialog read-heart-dialog" id="readHeartDialog" aria-labelledby="readHeartTitle">
+    <button class="dialog-close" type="button" data-close-dialog="readHeartDialog" aria-label="关闭">×</button>
+    <p class="eyebrow">A HEART ON OUR TREE</p>
+    <h2 id="readHeartTitle">想对你说</h2>
+    <blockquote id="readHeartText"></blockquote>
+    <p class="read-heart-date" id="readHeartDate"></p>
+  </dialog>
+
+  <div class="orientation-gate" role="status">
+    <div class="orientation-card">
+      <span class="orientation-cat" aria-hidden="true">ฅ^•ﻌ•^ฅ</span>
+      <strong>把屏幕横过来呀</strong>
+      <p>这是一本横向翻开的小小纪念册。</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
